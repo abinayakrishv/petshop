@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mega Menu - Dogs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    nav {
+      background-color: #008080;
+      padding: 0;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .navbar > ul {
+      list-style: none;
+      display: flex;
+      padding: 0;
+      margin: 0;
+    }
+
+    .navbar > ul > li {
+      position: relative;
+    }
+
+    .navbar a {
+      display: block;
+      padding: 15px 20px;
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      background-color: #006666;
+    }
+
+    /* Mega Dropdown */
+    .mega-menu {
+      display: none;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      background-color: #e0f5f7;
+      width: 100vw;
+      padding: 20px 60px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      z-index: 10;
+    }
+
+    .navbar li:hover .mega-menu {
+      display: flex;
+    }
+
+    .mega-column {
+      flex: 1;
+      margin: 0 20px;
+    }
+
+    .mega-menu h3 {
+      margin-bottom: 10px;
+      color: #b30000;
+      font-size: 18px;
+    }
+
+    .mega-menu a {
+      color: black;
+      text-decoration: none;
+      display: block;
+      padding: 5px 0;
+    }
+
+    .mega-menu a:hover {
+      text-decoration: underline;
+    }
+
+    .mega-menu-wrapper {
+      display: flex;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="navbar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li>
+          <a href="#">Dogs ⌄</a>
+          <div class="mega-menu">
+            <div class="mega-menu-wrapper">
+              <div class="mega-column">
+                <h3>Food</h3>
+                <a href="#">Dry Food</a>
+                <a href="#">Wet Food</a>
+                <a href="#">Prescribed Food</a>
+              </div>
+              <div class="mega-column">
+                <h3>Treats</h3>
+                <a href="#">Biscuit</a>
+                <a href="#">Dental Treats</a>
+                <a href="#">Calcium Chew</a>
+                <a href="#">Chicken Treat</a>
+              </div>
+              <div class="mega-column">
+                <h3>Clothing</h3>
+                <a href="#">Coat</a>
+                <a href="#">Jacket</a>
+                <a href="#">T Shirt</a>
+                <a href="#">Shirt</a>
+              </div>
+              <div class="mega-column">
+                <h3>Groom</h3>
+                <a href="#">Shampoos</a>
+                <a href="#">Wipes</a>
+                <a href="#">Grooming Tool</a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="#">Cats</a></li>
+        <li><a href="#">Small Pets</a></li>
+        <li><a href="#">Birds</a></li>
+        <li><a href="#">Grooming</a></li>
+        <li><a href="#">Vets</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+</body>
+</html>

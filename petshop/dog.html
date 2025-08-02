@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Dogs</h1>
+
+<div class="category-buttons">
+  <button onclick="filterProducts('all')"><i class="fa-solid fa-bone"></i> All</button>
+  <button onclick="filterProducts('dogfood')"> <i class="fa-light fa-bowl-food"></i> Dog Food</button>
+  <button onclick="filterProducts('clothings')"> <i class="fa-solid fa-shirt"></i> Clothings</button>
+  <button onclick="filterProducts('vet')"></button><i class="fa-solid fa-stethoscope"></i>Vet Product</button>
+</div>
+<div class="products">
+  <div class="product-card" data-category="all">
+    <img src="images/Dog/38.jpg" alt="pettoy">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Pet Toy</h3>
+    <div class="price">Rs.650</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  
+  <div class="product-card" data-category="all">
+    <img src="images/Dog/6.jpg" alt="Dog dress">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Dog Dress</h3>
+    <div class="price">Rs.900</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+  <div class="product-card" data-category="all">
+    <img src="images/Dog/12.jpg" alt="Dog Lash">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Dog Lash</h3>
+    <div class="price">Rs.900</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="products"></div>
+
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/27.jpg" alt="Carniwel">
+    <div class="rating">⭐ 4.2</div>
+    <h3>Carniwel</h3>
+    <div class="price">Rs. 150</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/28.jpg" alt="Carniwel">
+    <div class="rating">⭐ 4.2</div>
+    <h3>Carniwel</h3>
+    <div class="price">Rs. 300</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/31.jpg" alt="Carniwel">
+    <div class="rating">⭐ 4.2</div>
+    <h3>Carniwel</h3>
+    <div class="price">Rs. 200</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/33.jpg" alt="Pedigree">
+    <div class="rating">⭐ 4.4</div>
+    <h3>Pedigree</h3>
+    <div class="price">Rs. 750</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/26.jpg" alt="Snak">
+    <div class="rating">⭐ 4.9</div>
+    <h3>Snak</h3>
+    <div class="price">Rs. 700</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/29.jpg" alt="Fresh Lamb">
+    <div class="rating">⭐ 4.2</div>
+    <h3>Fresh Lamb</h3>
+    <div class="price">Rs. 300</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/32.jpg" alt="Black Hawk">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Black Hawk</h3>
+    <div class="price">Rs. 350</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/50.jpg" alt="One Pluse">
+    <div class="rating">⭐ 4.2</div>
+    <h3>One Pluse</h3>
+    <div class="price">Rs. 350</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/49.jpg" alt="Royal Canin">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Royal Canin</h3>
+    <div class="price">Rs. 240</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/48.jpg" alt="Proactive Health">
+    <div class="rating">⭐ 4.3</div>
+    <h3>Proactive Health</h3>
+    <div class="price">Rs. 550</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/47.jpg" alt="VetLife">
+    <div class="rating">⭐ 4.1</div>
+    <h3>VetLife</h3>
+    <div class="price">Rs. 700</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="dogfood">
+    <img src="images/Dog/46.jpg" alt="Every Dawg">
+    <div class="rating">⭐ 4.7</div>
+    <h3>Every Dawg</h3>
+    <div class="price">Rs. 750</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/5.jpg" alt="Pet Toy">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Pet Toy</h3>
+    <div class="price">Rs. 650</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/6.jpg" alt="Duck Toy">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Duck Toy</h3>
+    <div class="price">Rs. 750</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/7.jpg" alt="Dog Ball">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Dog Ball</h3>
+    <div class="price">Rs. 750</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/8.jpg" alt="Squesh">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Squesh</h3>
+    <div class="price">Rs. 450</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/9.jpg" alt="Dog Toy">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Dog Toy</h3>
+    <div class="price">Rs. 700</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/10.jpg" alt="Squeshy">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Squeshy</h3>
+    <div class="price">Rs. 900</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/56.jpg" alt="Boan">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Boan</h3>
+    <div class="price">Rs. 750</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/55.jpg" alt="Duck Toy">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Duck Toy</h3>
+    <div class="price">Rs. 650</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/54.jpg" alt="Squeshy">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Squeshy</h3>
+    <div class="price">Rs. 740</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/53.jpg" alt="DogToy">
+    <div class="rating">⭐ 4.0</div>
+    <h3>Squeshy</h3>
+    <div class="price">Rs. 500</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/52.jpg" alt="Boan">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Boan</h3>
+    <div class="price">Rs. 950</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+  <div class="product-card" data-category="clothings">
+    <img src="images/Dog/51.jpg" alt="Boan">
+    <div class="rating">⭐ 4.5</div>
+    <h3>Squeshy</h3>
+    <div class="price">Rs. 950</div>
+    <button class="add-to-cart">Add To Cart</button>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
